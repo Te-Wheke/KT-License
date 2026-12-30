@@ -46,6 +46,28 @@ carry, for people and for licence scanners alike.
   This keeps machine-readable tagging honest while the SPDX request is
   unresolved.
 
+### No Māori licence on the SPDX License List yet
+
+Checked on 31 December 2026 against the
+[SPDX License List](https://spdx.org/licenses/), version 3.29.0: searching
+the list's licence names and identifiers for Māori/Maori, Kaitiaki,
+Aotearoa, New Zealand, Taiuru, Indigenous, and `KT-License` returned no
+matches. We found no Māori licence currently on the SPDX License List.
+
+Māori licences exist outside the list, including
+[Te Hiku Media's Kaitiakitanga License](https://blog.papareo.nz/a-practical-guide-to-creating-your-own-stewardship-license/),
+under which use follows tikanga and benefits return to the source
+community, and
+[Karaitiana Taiuru's six Kaitiakitanga Māori Data Sovereignty Licences](https://www.taiuru.co.nz/maori-data-sovereignty-licences/)
+(2021), adapted from Te Hiku Media's licence. Neither carries an SPDX
+identifier.
+
+KT License is therefore not duplicating an existing Māori SPDX licence. If
+it is accepted onto the list, it would be the first Māori licence there that
+we are aware of. Note that SPDX listing is also distinct from OSI approval:
+listing provides a standard identifier, name, text, and permanent URL so
+tools can recognise a licence, while OSI approval is recorded separately.
+
 ## Reading the core terms
 
 These notes describe the intent already expressed in the version 1.0 text.
