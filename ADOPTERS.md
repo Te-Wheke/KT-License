@@ -8,6 +8,7 @@ which matters for recognition of the licence, including the SPDX request.
 | Work | Kaitiaki / steward | KT version | Tikanga schedule | Since |
 | --- | --- | --- | --- | --- |
 | [Te-Wheke/.whkpp](https://github.com/Te-Wheke/.whkpp) (`LICENSE`) | Tuhura Marama o Aotearoa | 1.0 | Not yet published | 2025 |
+| [Te-Wheke/privacy-audit](https://github.com/Te-Wheke/privacy-audit) (`LICENSE-KT`, dual-licensed with Apache-2.0) | Te-Wheke | 1.0 | Not yet published | 2026-12-31 |
 
 ## Add your work
 
